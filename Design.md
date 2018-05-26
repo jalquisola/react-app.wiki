@@ -1,4 +1,4 @@
-## Design Overview
+## Component State Overview
 
 | Component | Stateless | Stateful |
 | :---      |     :---: | ---: |
